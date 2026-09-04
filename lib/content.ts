@@ -282,6 +282,16 @@ export const advisors: Advisor[] = [
     expertise: ["기업 세무 컨설팅", "재무 전략 수립", "세무 리스크 관리", "재무 구조 최적화"],
     roleKcg: "재무 안정성 확보 및 리스크 관리",
   },
+  {
+    name: "김남희",
+    role: "고문",
+    en: "Strategy Advisor",
+    icon: "lightbulb",
+    current: ["KCG(케이씨지) 고문 (2026.09 ~)"],
+    education: "서울대학교 경영학과 재학 중",
+    expertise: ["사업 전략 수립", "마케팅 전략"],
+    roleKcg: "마케팅 방향 및 사업 전략 수립 자문",
+  },
 ];
 
 export const awards = [

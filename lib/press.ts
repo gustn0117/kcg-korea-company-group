@@ -9,6 +9,13 @@ export type PressItem = {
 // 사용자 제공 링크에서 수집한 실제 기사 제목·언론사·발행일 (최신순)
 export const pressItems: PressItem[] = [
   {
+    title: "케이씨지, 김남희 씨 고문 영입···마케팅·전략 자문 강화",
+    outlet: "이넷뉴스",
+    date: "2026-09-04",
+    url: "https://www.enetnews.co.kr/news/articleView.html?idxno=54072",
+    category: "advisory",
+  },
+  {
     title: "케이씨지(KCG) 김동인 대표, 국회 재정경제기획위원장 표창 수상",
     outlet: "K스피릿",
     date: "2026-06-01",
