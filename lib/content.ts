@@ -292,6 +292,15 @@ export const advisors: Advisor[] = [
     expertise: ["사업 전략 수립", "마케팅 전략"],
     roleKcg: "마케팅 방향 및 사업 전략 수립 자문",
   },
+  {
+    name: "박성은",
+    role: "고문",
+    en: "Strategy Advisor",
+    icon: "target",
+    current: ["KCG(케이씨지) 고문 (2026.09 ~)"],
+    expertise: ["사업 전략 수립", "마케팅 전략", "신규 사업 검토"],
+    roleKcg: "마케팅 전략 및 신규 사업 방향 자문",
+  },
 ];
 
 export const awards = [
