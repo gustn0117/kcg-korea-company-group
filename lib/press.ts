@@ -9,6 +9,13 @@ export type PressItem = {
 // 사용자 제공 링크에서 수집한 실제 기사 제목·언론사·발행일 (최신순)
 export const pressItems: PressItem[] = [
   {
+    title: "케이씨지(KCG), '사이드톡'과 파트너십 체결···디지털 서비스 협력 확대",
+    outlet: "이넷뉴스",
+    date: "2026-10-12",
+    url: "https://www.enetnews.co.kr/news/articleView.html?idxno=55201",
+    category: "partnership",
+  },
+  {
     title: "케이씨지, 박성은 고문 영입...마케팅 전략 자문 맡는다",
     outlet: "매일안전신문",
     date: "2026-09-07",

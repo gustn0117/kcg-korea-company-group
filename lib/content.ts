@@ -350,6 +350,7 @@ export const partners = [
   "금산 엔젤홈 하우스",
   "더마핏",
   "크레드잇",
+  "사이드톡",
 ];
 
 export const processSteps = [
