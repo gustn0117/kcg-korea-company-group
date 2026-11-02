@@ -283,23 +283,14 @@ export const advisors: Advisor[] = [
     roleKcg: "재무 안정성 확보 및 리스크 관리",
   },
   {
-    name: "김남희",
+    name: "주현",
     role: "고문",
     en: "Strategy Advisor",
     icon: "lightbulb",
-    current: ["KCG(케이씨지) 고문 (2026.09 ~)"],
-    education: "서울대학교 경영학과 재학 중",
-    expertise: ["사업 전략 수립", "마케팅 전략"],
-    roleKcg: "마케팅 방향 및 사업 전략 수립 자문",
-  },
-  {
-    name: "박성은",
-    role: "고문",
-    en: "Strategy Advisor",
-    icon: "target",
-    current: ["KCG(케이씨지) 고문 (2026.09 ~)"],
-    expertise: ["사업 전략 수립", "마케팅 전략", "신규 사업 검토"],
-    roleKcg: "마케팅 전략 및 신규 사업 방향 자문",
+    current: ["KCG(케이씨지) 고문 (2026.10 ~)"],
+    career: ["쿠팡 서비스·사업·경영전략 기획", "네이버 해피빈 신사업·전략 기획"],
+    expertise: ["사업기획", "경영전략", "신규 사업 검토"],
+    roleKcg: "사업기획 및 중장기 전략 방향 자문",
   },
 ];
 
@@ -351,6 +342,7 @@ export const partners = [
   "더마핏",
   "크레드잇",
   "사이드톡",
+  "귤잇다",
 ];
 
 export const processSteps = [

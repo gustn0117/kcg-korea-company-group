@@ -9,25 +9,25 @@ export type PressItem = {
 // 사용자 제공 링크에서 수집한 실제 기사 제목·언론사·발행일 (최신순)
 export const pressItems: PressItem[] = [
   {
+    title: "케이씨지(KCG), 주현 고문 영입···사업기획·경영전략 분야 전문성 강화",
+    outlet: "이넷뉴스",
+    date: "2026-10-29",
+    url: "https://www.enetnews.co.kr/news/articleView.html?idxno=55806",
+    category: "advisory",
+  },
+  {
+    title: "케이씨지·귤잇다, 제주 지역 상생 플랫폼 활성화 위한 협력 나서",
+    outlet: "매일안전신문",
+    date: "2026-10-28",
+    url: "https://idsn.co.kr/news/view/1065594149035277",
+    category: "partnership",
+  },
+  {
     title: "케이씨지(KCG), '사이드톡'과 파트너십 체결···디지털 서비스 협력 확대",
     outlet: "이넷뉴스",
     date: "2026-10-12",
     url: "https://www.enetnews.co.kr/news/articleView.html?idxno=55201",
     category: "partnership",
-  },
-  {
-    title: "케이씨지, 박성은 고문 영입...마케팅 전략 자문 맡는다",
-    outlet: "매일안전신문",
-    date: "2026-09-07",
-    url: "https://idsn.co.kr/news/view/1065590855132531",
-    category: "advisory",
-  },
-  {
-    title: "케이씨지, 김남희 씨 고문 영입···마케팅·전략 자문 강화",
-    outlet: "이넷뉴스",
-    date: "2026-09-04",
-    url: "https://www.enetnews.co.kr/news/articleView.html?idxno=54072",
-    category: "advisory",
   },
   {
     title: "케이씨지(KCG) 김동인 대표, 국회 재정경제기획위원장 표창 수상",
