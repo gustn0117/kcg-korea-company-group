@@ -87,6 +87,16 @@ function Youtube({ className }: LucideProps) {
     </svg>
   );
 }
+function Naver({ className }: LucideProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden>
+      <path
+        fillRule="evenodd"
+        d="M6 2h12a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4Zm7.78 10.35L10.07 7H7v10h3.22v-5.35L13.93 17H17V7h-3.22v5.35Z"
+      />
+    </svg>
+  );
+}
 
 const map: Record<string, IconType> = {
   "circle-check": CircleCheck,
@@ -137,6 +147,7 @@ const map: Record<string, IconType> = {
   "building-2": Building2,
   facebook: Facebook,
   youtube: Youtube,
+  naver: Naver,
   check: Check,
   star: Star,
   "external-link": ExternalLink,

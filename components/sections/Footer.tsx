@@ -1,5 +1,8 @@
 import { Icon } from "../Icon";
-import { company, navLinks } from "@/lib/content";
+import { company, navLinks, socials } from "@/lib/content";
+
+const socialBox =
+  "hair relative flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white/50";
 
 const bizRows = [
   { label: "상호", value: "케이씨지 (KCG · 코리아컴퍼니그룹)" },
@@ -22,12 +25,21 @@ export function Footer() {
               아우르는 통합 디지털 마케팅 솔루션을 제공합니다.
             </p>
             <div className="mt-5 flex gap-2.5">
-              {["instagram", "facebook", "youtube"].map((s) => (
-                <span
-                  key={s}
-                  className="hair relative flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white/50"
-                  aria-label={s}
+              {socials.map((s) => (
+                <a
+                  key={s.icon}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={s.label}
+                  title={s.label}
+                  className={`${socialBox} transition hover:border-brand/40 hover:text-brand`}
                 >
+                  <Icon name={s.icon} className="h-4 w-4" />
+                </a>
+              ))}
+              {["facebook", "youtube"].map((s) => (
+                <span key={s} className={socialBox} aria-label={s}>
                   <Icon name={s} className="h-4 w-4" />
                 </span>
               ))}

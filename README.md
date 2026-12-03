@@ -8,7 +8,7 @@
 - **Next.js 16** (App Router) + **React 19** + **TypeScript**
 - **Tailwind CSS v4** (CSS 기반 `@theme` 토큰)
 - **Pretendard** 가변 폰트 (self-host, `next/font/local`)
-- **lucide-react** 아이콘 + 일부 커스텀 SVG(인스타/페북/유튜브)
+- **lucide-react** 아이콘 + 일부 커스텀 SVG(인스타/페북/유튜브/네이버)
 - 스크롤 리빌은 경량 커스텀 훅(IntersectionObserver + CSS) — 무거운 애니메이션 라이브러리 미사용
 
 ## 실행 방법

@@ -23,6 +23,11 @@ export const company = {
   websiteUrl: "https://www.kcgkorea.com",
 };
 
+export const socials = [
+  { icon: "naver", label: "네이버 블로그", href: "https://blog.naver.com/kcgmkt" },
+  { icon: "instagram", label: "인스타그램", href: "https://www.instagram.com/kcgmkt/" },
+];
+
 export const offices = [
   {
     label: "본사",
