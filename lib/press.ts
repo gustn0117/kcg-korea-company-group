@@ -3,11 +3,18 @@ export type PressItem = {
   outlet: string;
   date: string; // YYYY-MM-DD
   url: string;
-  category: "partnership" | "advisory" | "award";
+  category: "partnership" | "advisory" | "award" | "interview";
 };
 
 // 사용자 제공 링크에서 수집한 실제 기사 제목·언론사·발행일 (최신순)
 export const pressItems: PressItem[] = [
+  {
+    title: "블록체인 커뮤니티에서 종합광고대행사로, ‘신뢰’를 설계하는 연결형 마케터 김동인",
+    outlet: "CEO투데이",
+    date: "2026-11-25",
+    url: "https://www.ceotoday.kr/noculboda-sinroe-gogaegyi-gogaegeul-bonda-beulrogcein-keomyunitieseo-jonghabgwanggodaehaengsaro-doyaghan-keissiji-gimdongin-daepyo/",
+    category: "interview",
+  },
   {
     title: "케이씨지(KCG), 주현 고문 영입···사업기획·경영전략 분야 전문성 강화",
     outlet: "이넷뉴스",
@@ -196,4 +203,5 @@ export const pressOutlets = [
   "경북신문",
   "더쎈뉴스",
   "아이티비즈",
+  "CEO투데이",
 ];

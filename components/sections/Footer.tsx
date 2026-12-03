@@ -1,9 +1,6 @@
 import { Icon } from "../Icon";
 import { company, navLinks, socials } from "@/lib/content";
 
-const socialBox =
-  "hair relative flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white/50";
-
 const bizRows = [
   { label: "상호", value: "케이씨지 (KCG · 코리아컴퍼니그룹)" },
   { label: "대표", value: company.ceo },
@@ -33,15 +30,10 @@ export function Footer() {
                   rel="noopener noreferrer"
                   aria-label={s.label}
                   title={s.label}
-                  className={`${socialBox} transition hover:border-brand/40 hover:text-brand`}
+                  className="hair relative flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white/50 transition hover:border-brand/40 hover:text-brand"
                 >
                   <Icon name={s.icon} className="h-4 w-4" />
                 </a>
-              ))}
-              {["facebook", "youtube"].map((s) => (
-                <span key={s} className={socialBox} aria-label={s}>
-                  <Icon name={s} className="h-4 w-4" />
-                </span>
               ))}
             </div>
           </div>
