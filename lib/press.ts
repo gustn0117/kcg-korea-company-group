@@ -9,6 +9,20 @@ export type PressItem = {
 // 사용자 제공 링크에서 수집한 실제 기사 제목·언론사·발행일 (최신순)
 export const pressItems: PressItem[] = [
   {
+    title: "케이씨지(KCG), 블록체인 전문기업 유니데카와 파트너십 체결",
+    outlet: "이넷뉴스",
+    date: "2026-12-14",
+    url: "https://www.enetnews.co.kr/news/articleView.html?idxno=57473",
+    category: "partnership",
+  },
+  {
+    title: "케이씨지, 써치이노베이션과 파트너십...건축 플랫폼 분야 협력",
+    outlet: "더파워",
+    date: "2026-12-08",
+    url: "https://www.thepowernews.co.kr/view.php?ud=20261208145600597937600e7ec7_7",
+    category: "partnership",
+  },
+  {
     title: "블록체인 커뮤니티에서 종합광고대행사로, ‘신뢰’를 설계하는 연결형 마케터 김동인",
     outlet: "CEO투데이",
     date: "2026-11-25",
@@ -204,4 +218,5 @@ export const pressOutlets = [
   "더쎈뉴스",
   "아이티비즈",
   "CEO투데이",
+  "더파워",
 ];

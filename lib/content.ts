@@ -292,8 +292,9 @@ export const advisors: Advisor[] = [
     role: "고문",
     en: "Strategy Advisor",
     icon: "lightbulb",
-    current: ["KCG(케이씨지) 고문 (2026.10 ~)"],
+    current: ["대한민국 엔터테인먼트협회 부회장", "KCG(케이씨지) 고문 (2026.10 ~)"],
     career: ["쿠팡 서비스·사업·경영전략 기획", "네이버 해피빈 신사업·전략 기획"],
+    education: "중앙대학교 졸업",
     expertise: ["사업기획", "경영전략", "신규 사업 검토"],
     roleKcg: "사업기획 및 중장기 전략 방향 자문",
   },
@@ -348,6 +349,8 @@ export const partners = [
   "크레드잇",
   "사이드톡",
   "귤잇다",
+  "써치이노베이션",
+  "유니데카",
 ];
 
 export const processSteps = [
